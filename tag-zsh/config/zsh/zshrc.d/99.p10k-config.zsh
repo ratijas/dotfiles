@@ -1,3 +1,6 @@
+export VIRTUAL_ENV_DISABLE_PROMPT=1
+export PYENV_VIRTUALENV_DISABLE_PROMPT=1
+
 [[ -f    /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme ]] &&
   source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
 
