@@ -83,9 +83,13 @@
 		"tabbar",
 		"combobox",
 		"kde",
-		"href"
+		"href",
+		"readonly",
+		"abc",
+		"Innopolis",
+		"Tkachenko",
 	],
-	"dictionary": "Packages/User/dictionaries/ru_RU.dic",
+	"dictionary": "Dictionaries/ru_RU.dic",
 	"close_deleted_files": false,
 	"word_separators": "./\\()\"'-:,.;<>~!@#$%^&*|+=[]{}`~?«»",
 	"binary_file_patterns":

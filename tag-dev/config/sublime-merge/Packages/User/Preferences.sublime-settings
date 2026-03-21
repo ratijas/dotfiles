@@ -50,4 +50,5 @@
 	/*"editor_argument_format": "code \"${file}:${line}:${col}\"",*/
 	/*"editor_path": "code",*/
 	/*"editor_argument_format": "--goto ${file}:${line}:${col}",*/
+	"expand_untracked_files_by_default": true,
 }
