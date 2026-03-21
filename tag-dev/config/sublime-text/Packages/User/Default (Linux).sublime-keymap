@@ -145,5 +145,12 @@
     {
         "command": "",
         "keys": ["f5"]
+    },
+    {
+        "keys": ["alt+z"],
+        "command": "toggle_setting",
+        "args": {
+            "setting": "word_wrap"
+        }
     }
 ]
